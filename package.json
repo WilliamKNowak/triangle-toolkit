@@ -1,0 +1,32 @@
+{
+  "name": "triangle-toolkit",
+  "version": "1.0.0",
+  "description": "Make use of trig ratios, etc., in the command line",
+  "main": "index.js",
+  "bin": "index.js",
+  "scripts": {
+    "build": "npm run clean && pkg .",
+    "clean": "npx prettier -w index.js ./utilities/*.js ./modules/*.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "pkg": "^5.8.1",
+    "prettier": "^3.10.2"
+  },
+  "pkg": {
+    "targets": [
+      "latest-linux-x64",
+      "latest-win-x64"
+    ],
+    "assets": [
+      "assets/*"
+    ],
+    "outputPath": "dist"
+  },
+  "prettier": {
+    "tabWidth": 4
+  }
+}
